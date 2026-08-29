@@ -1,0 +1,107 @@
+# ==========================================
+# Environment Variables & Secrets 🔐
+# ==========================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+!.env.example
+
+# Secrets & Credentials
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ==========================================
+# Python & Virtual Environments 🐍
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Distribution & Packaging
+build/
+devel/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# IDEs & Editors 🖊️
+# ==========================================
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+.atom/
+*.swp
+*.swo
+
+# ==========================================
+# Testing & Coverage 🧪
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# ==========================================
+# OS Generated Files 💻
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSSharedFileList
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# Logs & Temp Files 📝
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+*.bak
+*.tmp
+*.swp
+
+# ==========================================
+# Project Specific Artifacts 🎯
+# ==========================================
+output/
+results/
+audit_results/
+temp_uploads/

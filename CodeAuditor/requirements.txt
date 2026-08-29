@@ -1,0 +1,26 @@
+# LangGraph & LangChain Core
+langgraph>=0.0.50
+langchain>=0.1.20
+langchain-core>=0.1.30
+langchain-google-genai>=0.0.15
+
+# Google AI
+google-generativeai>=0.3.0
+google-ai-generativelanguage>=0.4.0
+
+# Web Framework & UI
+streamlit>=1.28.0
+streamlit-extras>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+jsonschema>=4.19.0
+
+# Async support
+httpx>=0.25.0
+
+# Development
+pytest>=7.4.0
+black>=23.9.0
+flake8>=6.0.0
